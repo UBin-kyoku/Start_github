@@ -1,4 +1,5 @@
 .claude/
 PLAN.md
 .env
+menu.db
 __pycache__/
